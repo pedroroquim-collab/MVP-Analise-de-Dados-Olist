@@ -2,6 +2,8 @@
 
 MVP desenvolvido para a disciplina de Análise de Dados e Boas Práticas da pós-graduação em Ciência de Dados da PUC-Rio.
 
+**📓 [Acessar o MVP completo — Notebook Jupyter](https://github.com/pedroroquim-collab/MVP-Analise-de-Dados-Olist/blob/main/MVP_%E2%80%94_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)**
+
 ## Objetivo do projeto
 
 Investigar a relação entre o cumprimento dos prazos de entrega e a satisfação dos consumidores no comércio eletrônico brasileiro, utilizando dados reais disponibilizados pela Olist.
